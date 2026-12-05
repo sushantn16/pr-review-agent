@@ -14,7 +14,8 @@ OpenAI-compatible endpoint, or a model you host yourself.
 - **The model gets no tools:** the action reads the diff through the API and posts what the model returns, so a pull
   request can't make the model do anything.
 
-No runtime dependencies: Node 24 and `fetch`.
+No runtime dependencies: Node 24 and `fetch`. Where it came from and how I use it: [How I work: a vault for memory,
+Claude Code for hands, CI for the loop](https://iamsushant.dev/writing/how-i-work-with-ai/).
 
 ## Quick start
 
@@ -168,3 +169,5 @@ The action runs `src/index.ts` directly on the runner's Node 24, so there's no b
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+Built by [Sushant Nandwani](https://iamsushant.dev/).
